@@ -1,4 +1,4 @@
-## Hi My name is Pedro Miotto! 
+## Hi, My name is Pedro Miotto! 
 
 
 ### Student & Future Full-Stack Developer
@@ -11,7 +11,7 @@ I'm always open to collaborations that help me gain practical experience and sha
 ## Dev Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,html,css,mysql&perrow=6" />
+  <img src="https://skillicons.dev/icons?i=python,java,spring,js,ts,react,html,css,mysql,postgres&perrow=5" />
 </p>
 
 ## Tools
