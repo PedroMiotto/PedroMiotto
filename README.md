@@ -17,7 +17,7 @@ I'm always open to collaborations that help me gain practical experience and sha
 ## Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,idea,postman,git&perrow=4" />
+  <img height="85" img src="https://skillicons.dev/icons?i=vscode,idea,postman,git&perrow=4" />
 </p>
 
 ---
