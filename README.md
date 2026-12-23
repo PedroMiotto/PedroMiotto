@@ -1,6 +1,5 @@
 ## Hi, My name is Pedro Miotto! 
 
-
 ### Student & Future Full-Stack Developer
 
 I'm currently studying programming and software engineering, working on personal projects to grow as a developer.
@@ -17,7 +16,7 @@ I'm always open to collaborations that help me gain practical experience and sha
 ## Tools
 
 <p align="left">
-  <img height="85" img src="https://skillicons.dev/icons?i=vscode,idea,postman,git&perrow=4" />
+  <img src="https://skillicons.dev/icons?i=vscode,idea,postman,git&perrow=4" />
 </p>
 
 ---
@@ -30,3 +29,13 @@ I'm always open to collaborations that help me gain practical experience and sha
 
 ---
 
+### Connect with me
+
+<p align="left">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+  <a href="mailto:seu-email@gmail.com">
+    <img src="https://shields.io" />
+  </a>
+</p>
