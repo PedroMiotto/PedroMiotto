@@ -10,13 +10,7 @@ I'm always open to collaborations that help me gain practical experience and sha
 ## Dev Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,spring,js,ts,react,html,css,mysql,postgres&perrow=5" />
-</p>
-
-## Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,idea,postman,git&perrow=4" />
+  <img height="85" src="https://skillicons.dev" />
 </p>
 
 ---
@@ -28,14 +22,3 @@ I'm always open to collaborations that help me gain practical experience and sha
 - Build real-world applications  
 
 ---
-
-### Connect with me
-
-<p align="left">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:seu-email@gmail.com">
-    <img src="https://shields.io" />
-  </a>
-</p>
