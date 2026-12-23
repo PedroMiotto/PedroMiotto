@@ -5,7 +5,7 @@
 I'm a Software Engineering student at **Univille** building full-stack web applications and open-source CLI/TUI tools.
 Always open to collaborations, feedback, and projects that solve real-world problems.
 
----
+
 
 ## Dev Skills
 
@@ -13,7 +13,7 @@ Always open to collaborations, feedback, and projects that solve real-world prob
   <img src="https://skillicons.dev/icons?i=java,py,js,ts,rust,postgres,html,react" alt="Dev Skills" />
 </p>
 
----
+
 
 ### Goals
 
@@ -21,5 +21,5 @@ Always open to collaborations, feedback, and projects that solve real-world prob
 - Contribute to open-source projects  
 - Build real-world applications  
 
----
+
 
