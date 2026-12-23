@@ -2,8 +2,8 @@
 
 ### Student & Future Full-Stack Developer
 
-I'm currently studying Software Engineering at **Univille**, working on personal and open-source projects to grow as a developer.
-I'm always open to collaborations that help me gain practical experience and sharpen my skills.
+I'm a Software Engineering student at **Univille** building full-stack web applications and open-source CLI/TUI tools.
+Always open to collaborations, feedback, and projects that solve real-world problems.
 
 ---
 
