@@ -15,7 +15,7 @@ Always open to collaborations, feedback, and projects that solve real-world prob
 
 
 
-### Goals
+## Goals
 
 - Become a Full-Stack Developer  
 - Contribute to open-source projects  
