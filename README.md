@@ -9,9 +9,7 @@ I'm always open to collaborations that help me gain practical experience and sha
 
 ## Dev Skills
 
-<p align="left">
-  <img height="85" src="https://skillicons.dev" />
-</p>
+![Dev Skills](https://skillicons.dev)
 
 ---
 
